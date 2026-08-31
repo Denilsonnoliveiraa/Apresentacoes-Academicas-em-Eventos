@@ -1,4 +1,4 @@
-# Apresenta-es-Acad-micas-em-Eventos
+# Apresentaçoes-Academicas em Eventos
 
 # 🎤 Apresentações Acadêmicas em Eventos
 
